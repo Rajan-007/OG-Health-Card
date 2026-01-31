@@ -1,0 +1,47 @@
+﻿
+==================================================
+[34m≡ƒº¬ HEALTH CARD APPLICATION TEST SUITE[0m
+==================================================
+[34m
+≡ƒôí Testing Server Connection...[0m
+[32m  Γ£ô Server is running[0m
+[32m  Γ£ô Landing page loads[0m
+[34m
+≡ƒöî Testing API Routes...[0m
+[32m  Γ£ô Extract API exists[0m
+[32m  Γ£ô Extract API validates input[0m
+[32m  Γ£ô Rejects short text[0m
+[34m
+≡ƒôä Testing Page Routes...[0m
+[32m  Γ£ô Landing page (/)[0m
+[32m  Γ£ô Create page (/create)[0m
+[32m  Γ£ô Cards list page (/cards)[0m
+[34m
+≡ƒñû Testing AI Extraction (requires GEMINI_API_KEY)...[0m
+[31m  Γ£ù AI extraction request[0m
+[31m    ΓåÆ Extraction failed: Failed to extract health data from report[0m
+[34m
+≡ƒöÉ Testing Hash Functionality...[0m
+[32m  Γ£ô Hash is generated[0m
+[32m  Γ£ô Hash is consistent[0m
+[32m  Γ£ô Hash is hexadecimal[0m
+[32m  Γ£ô Different data = different hash[0m
+[34m
+≡ƒÆ╛ Testing Database (IndexedDB via API simulation)...[0m
+[33m  ΓÜá IndexedDB requires browser environment[0m
+[33m  ΓåÆ Database will be tested via manual UI testing[0m
+[32m  Γ£ô Database module exists[0m
+
+==================================================
+[34m≡ƒôè TEST RESULTS SUMMARY[0m
+==================================================
+[32m  Γ£ô Passed: 13[0m
+[31m  Γ£ù Failed: 1[0m
+
+  Failed Tests:
+[31m    - AI extraction request: Extraction failed: Failed to extract health data from report[0m
+
+==================================================
+[32m  Γ£ô Overall: 93% tests passed[0m
+==================================================
+
